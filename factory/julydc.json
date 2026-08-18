@@ -1,0 +1,15 @@
+{
+	"name": "julydc",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2c9bdb49-6405-4e72-a231-6ebb4fd86ec1",
+		"tenantId": "580507c0-38bc-4196-8f49-fe096887bd81"
+	}
+}
